@@ -1,0 +1,11 @@
+PC DOCTOR PRO · MANUAL INTERACTIVO
+
+1. Extrae la carpeta completa de este ZIP.
+2. En Visual Studio Code: File > Open Folder > PC_Doctor_Pro.
+3. Abre index.html mediante Live Server o haz doble clic desde el Explorador de Windows.
+
+Incluye seis módulos en español, explorador de hardware, simuladores, diagnóstico guiado, laboratorio de tres casos, lista de mantenimiento, evaluación, búsqueda y progreso local.
+No necesita internet, base de datos ni XAMPP. El progreso se guarda en el navegador cuando este permite localStorage.
+
+Archivos editables: index.html, estilos.css y script.js.
+Fuente: Scott Mueller, Upgrading and Repairing PCs, 20.ª ed. (2012), capítulo 20. Resumen educativo y casos simulados, no traducción literal. No realiza diagnóstico real del hardware.
